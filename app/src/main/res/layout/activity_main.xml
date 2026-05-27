@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://tools.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wirtualny Garaż"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etBrand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Marka samochodu"
+        android:inputType="textCapWords"
+        android:layout_marginBottom="12dp"/> <EditText
+    android:id="@+id/etModel"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Model samochodu"
+    android:inputType="text"
+    android:layout_marginBottom="12dp"/> <EditText
+    android:id="@+id/etProductionYear"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Rok produkcji"
+    android:inputType="number"
+    android:layout_marginBottom="20dp"/> <Button
+    android:id="@+id/btnSubmit"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Dodaj i wyświetl"
+    android:layout_marginBottom="24dp"/> <TextView
+    android:id="@+id/tvResult"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="18sp"
+    android:textColor="@android:color/black"
+    android:gravity="center"
+    tools:text="Tutaj pojawi się podsumowanie."/>
+
+</LinearLayout>
